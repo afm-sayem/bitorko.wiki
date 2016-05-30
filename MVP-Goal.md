@@ -39,5 +39,6 @@ Authentication and authorization for institutions and individuals.
 ###Analytics and progress tracking
 - Team profile
 - Club profile
-- Suggestions
-- Weakness identification
+- Video recordings
+- Growth opportunities
+- Performance in specific topics
